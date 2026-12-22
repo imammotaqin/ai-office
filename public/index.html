@@ -1564,7 +1564,7 @@ if (ld) ld.remove();
 // pulihkan log & history task dari server
 pollHistory();
 document.getElementById('teamhdr').textContent = `Tim · ${agents.length} Karyawan`;
-logEvent(`🏢 AIIMUT OFFICE buka — ${agents.length} karyawan siap, memantau session OpenCode…`, '#8ea0bd');
+logEvent(OFFLINE ? `🏢 AIIMUT OFFICE buka — ${agents.length} karyawan siap, mode demo statis (SIM)…` : `🏢 AIIMUT OFFICE buka — ${agents.length} karyawan siap, memantau session OpenCode…`, '#8ea0bd');
 
 window.__office = {
   F, ROOMS, agents, STALL_SLOTS, SERVER_SPOTS, walkable, slotOwner, DESKS, MEET_SEATS, bfsPath,
