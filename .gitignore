@@ -1,0 +1,8 @@
+# runtime / lokal
+logs/
+snapshots/
+backup/
+tools/
+.supervisor.pid
+node_modules/
+*.log
